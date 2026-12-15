@@ -9,3 +9,5 @@ public class Truck extends Machine {
         System.out.println("The truck has stopped working.");
     }
 }
+
+
