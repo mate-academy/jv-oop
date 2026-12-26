@@ -1,4 +1,4 @@
-package mate.academy.solutions;
+package core.basesyntax;
 
 public abstract class Machine {
 
